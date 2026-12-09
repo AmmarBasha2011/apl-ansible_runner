@@ -1,20 +1,20 @@
 {
-  "name": "ansible_runner",
-  "package": "ansible-runner",
-  "version": "1.0.0",
-  "title": "مكتبة ansible_runner — مكتبة ansible_runner للغة APL للغة APL",
-  "description": "مكتبة ansible_runner للغة APL. كلمات عربية للغة APL تلف حزمة ansible_runner.",
-  "entry": "ansible_runner_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ansible-runner"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ansible_runner"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ansible_runner"
+ "name": "ansible_runner",
+ "package": "ansible-runner",
+ "version": "1.0.0",
+ "title": "مكتبة ansible_runner للغة APL",
+ "description": "مكتبة ansible_runner للغة APL. كلمات عربية للغة APL تلف حزمة ansible_runner.",
+ "entry": "ansible_runner_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ansible-runner"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ansible_runner"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ansible_runner"
 }
